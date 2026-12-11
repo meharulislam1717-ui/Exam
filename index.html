@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MCQ পরীক্ষা – রসায়ন ও জীববিজ্ঞান</title>
+<meta name="claude:search" content="রসায়ন ও জীববিজ্ঞানের ৫০টি বহুনির্বাচনি প্রশ্নের অনলাইন পরীক্ষা। শিক্ষার্থী উত্তর বেছে জমা দিলে স্কোর ও সঠিক উত্তর দেখায়। টাইমার আছে। কুইজ বা মক টেস্টের মতো।">
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--tx:#1f2328;--mut:#667;--bd:#d8d8d2;--pri:#2457c5;--ok:#1a7f3c;--okbg:#e3f5e8;--no:#c0392b;--nobg:#fbe7e4;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181c;--card:#20242a;--tx:#e8eaed;--mut:#9aa;--bd:#383d45;--pri:#7aa2f7;--ok:#6fd08c;--okbg:#17301f;--no:#ff8a7a;--nobg:#3a1f1c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16181c;--card:#20242a;--tx:#e8eaed;--mut:#9aa;--bd:#383d45;--pri:#7aa2f7;--ok:#6fd08c;--okbg:#17301f;--no:#ff8a7a;--nobg:#3a1f1c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;line-height:1.6}
+.w{max-width:720px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin:12px 0}
+h1{font-size:1.4rem;margin:8px 0}
+.mut{color:var(--mut)}
+button{font:inherit;background:var(--pri);color:#fff;border:0;border-radius:10px;padding:12px 20px;cursor:pointer}
+input[type=text]{font:inherit;width:100%;box-sizing:border-box;padding:10px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:8px 0;display:flex;justify-content:space-between;font-weight:600;z-index:5;border-bottom:1px solid var(--bd)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+label.o{display:block;padding:9px 10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+label.o input{margin-right:8px}
+label.o.ok{background:var(--okbg);border-color:var(--ok)}
+label.o.no{background:var(--nobg);border-color:var(--no)}
+.q{font-weight:600;margin-bottom:6px}
+.big{font-size:2.2rem;font-weight:700;color:var(--pri)}
+.hide{display:none}
+</style>
+</head>
+<body>
+<div class="w">
+<div id="start">
+<h1>MCQ পরীক্ষা</h1>
+<p class="mut">রসায়ন ও জীববিজ্ঞান · মোট ৫০টি প্রশ্ন · সময় ৩০ মিনিট · প্রতিটি প্রশ্নের মান ১</p>
+<div class="card"><label>আপনার নাম</label><input type="text" id="nm" placeholder="নাম লিখুন"></div>
+<button id="go">পরীক্ষা শুরু করুন</button>
+</div>
+<div id="exam" class="hide">
+<div class="bar"><span id="prog">০/৫০ উত্তর</span><span id="tm">৩০:০০</span></div>
+<div id="qs"></div>
+<button id="sub" style="width:100%;margin:12px 0 30px">জমা দিন</button>
+</div>
+<div id="res" class="hide"></div>
+</div>
+<script>
+const Q=[
+["পর্যায় সারণির কোন মৌলগুলিকে আদর্শ মৌল বলা হয়?",["গ্রুপ-১ এর মৌলসমূহ","১ম পর্যায়ের মৌলসমূহ","২য় ও ৩য় পর্যায়ের মৌলসমূহ","গ্রুপ-৩ এর মৌলসমূহ"],2],
+["পর্যায় সারণির কোন গ্রুপের মৌলগুলো জারক?",["গ্রুপ-17","গ্রুপ-16","গ্রুপ-1","গ্রুপ-2"],0],
+["কোনটি f ব্লক মৌল নয়?",["Lu(71)","Ac(89)","Lr(103)","Ce(58)"],1],
+["আধুনিক পর্যায় সারণিতে মৌলসমূহের ভৌত ও রাসায়নিক ধর্ম পর্যায়ক্রমে নিম্নের কোনটির সংখ্যার ভিত্তিতে আবর্তিত হয়?",["নিউটন","প্রোটন","প্রোটন ও নিউট্রন","ইলেকট্রন ও নিউট্রন"],1],
+["পর্যায় সারণিতে 39 পারমাণবিক সংখ্যাযুক্ত মৌলের অবস্থান হবে—",["f-ব্লকে","d-ব্লকে","p-ব্লকে","s-ব্লকে"],1],
+["লোহার 3d-অরবিটালে উপস্থিত বিজোড় ইলেকট্রনের সংখ্যা কত?",["4","5","6","7"],0],
+["সাধারণত পর্যায় সারণির কোন গ্রুপের মৌলগুলো s-ব্লকের অন্তর্ভুক্ত?",["IA ও IIA","IIA ও IIIA","IA ও IIB","IB ও IIA"],0],
+["নিচের কোনটি অধিক শক্তিশালী ক্ষার?",["NaOH","KOH","Ca(OH)₂","NH₄OH"],1],
+["Ca₃N₂ + 3H₂O → 3Ca(OH)₂ + X এই বিক্রিয়ায় X যৌগটি কি?",["NH₃","N₂","HNO₃","NO₂"],0],
+["পর্যায় সারণিতে অপধাতুর সংখ্যা কত?",["৬টি","১০টি","১২টি","১৫টি"],0],
+["অ্যানার্জি সেভিং বাল্বে নিম্নের কোনটি ব্যবহার করা হয়?",["রেডন","হিলিয়াম","আর্গন","পারদ"],2],
+["কোনটি বিরল গ্যাস?",["N₂","Ar","O₂","F₂"],1],
+["নিচের কোন আয়নটি রঙিন যৌগ গঠন করে?",["Ca²⁺","Ni²⁺","Hg²⁺","Zn²⁺"],1],
+["পর্যায় সারণিতে d-ব্লকের মৌল সংখ্যা কয়টি?",["24 টি","43 টি","41 টি","15 টি"],2],
+["নিচের কোন মৌলটি রঙিন যৌগ গঠন করে না?",["Co","Fe","Al","Cu"],2],
+["বিজোড় ইলেকট্রন সংখ্যার কোন ক্রমটি সঠিক?",["Mn²⁺ > Cr³⁺ > Fe²⁺","Mn²⁺ > Fe²⁺ > Cr³⁺","Cr³⁺ > Mn²⁺ > Fe²⁺","Fe²⁺ > Cr³⁺ > Mn²⁺"],1],
+["H₂ এর তুলনায় He গ্যাসের বেলুন উত্তোলন ক্ষমতা—",["70%","80%","100%","92%"],3],
+["পর্যায় সারণিতে কোন ব্লকে অধাতুর সংখ্যা বেশি?",["s","p","d","f"],1],
+["নিচের কোন মৌলটি f-block মৌল নয়?",["Ce","Sm","Np","Th"],3],
+["পর্যায় সারণিতে ‘Inner-transition’ মৌলের সংখ্যা কত?",["28","30","24","26"],0],
+["নিচের কোনটি স্থির যোজনী প্রদর্শন করে?",["Hg","Cd","Cu","Fe"],1],
+["কোনটি d-ব্লক মৌলের ক্ষেত্রে সত্য নয়?",["এরা ভারী ধাতু","এদের আয়নীকরণ বিভব s-ব্লক মৌল অপেক্ষা বেশি","এরা তাপ ও বিদ্যুৎ সুপরিবাহী","এদের জারণ অবস্থা অপরিবর্তনশীল"],3],
+["কোনটি অবস্থান্তর ধাতু?",["₅₇La","₃₀Zn","₃₉Y","₄₂Mo"],3],
+["কোন মৌলটি প্যারাম্যাগনেটিক নয়? (অথবা, কোন মৌলটি ডায়াম্যাগনেটিক?)",["Cr","Mn","Ti","Zn"],3],
+["Fe³⁺ আয়নের 3d-অরবিটালে বিজোড় ইলেকট্রনের সংখ্যা কত?",["3","4","5","6"],2],
+["মানবদেহের দীর্ঘতম কোষ কোনটি?",["মায়োসাইট","স্পারম্যাটোসাইট","নিউরন","ওভাম"],2],
+["প্রাণিকোষ বিষয়ে কোনটি সঠিক?",["কোষে সেন্ট্রোসোম থাকে","সাইটোপ্লাজমে প্লাস্টিড থাকে","সঞ্চিত খাদ্য সাধারণত শ্বেতসার","কোষ কেন্দ্রে বড় কোষ গহ্বর থাকে"],0],
+["প্রকৃত কোষ বিষয়ে কোনটি সঠিক?",["নিউক্লিয় বস্তুটি ক্রোমোসোম","অপেরনতন্ত্র বিদ্যমান","শ্বসন প্রক্রিয়া সবাত এবং অবাত","নিউক্লিয় বস্তুটি নিউক্লিওয়েড বা DNA"],0],
+["দেহকোষের ক্ষেত্রে কোনটি সঠিক?",["মিওসিস পদ্ধতিতে কোষ বৃদ্ধি করে","মিউটেশনের মাধ্যমে সন্তানে সঞ্চারিত হয়","হ্যাপ্লয়েড সংখ্যক ক্রোমোসোম থাকে","দেহের বিভিন্ন কোষে বিভেদিত হতে পারে"],3],
+["প্রোক্যারিয়টা উদ্ভিদের বৈশিষ্ট্য নয় কোনটি?",["রাইবোসোম ছাড়া অন্য কোনো আবরণী বেষ্টিত ক্ষুদ্রাঙ্গ নেই","সুনির্দিষ্ট নিউক্লিয়াস আছে","সালোকসংশ্লেষণের জন্য সুগঠিত প্লাস্টিড নেই","অ্যামাইটোসিস পদ্ধতিতে কোষ বিভাজন সম্পন্ন হয়"],1],
+["নিম্নের কোন উক্তিটি ইউক্যারিওটিক (সুকেন্দ্রিক) নিউক্লিয়াসের বেলায় প্রযোজ্য নয়?",["কোষের সকল প্রকার কার্য নিয়ন্ত্রণ করে","ইহা কোষস্থ সাইটোপ্লাজমে অবস্থিত একটি বিশেষ অংশ","একাধিক ক্রোমোসোম থাকে","ইহা ঝিল্লি দ্বারা আবৃত"],1],
+["ছত্রাক কোষ প্রাচীরের প্রধান উপাদান কোনটি?",["Chitin","Cellulose","Glycogen","Starch"],0],
+["নিচের কোনটি উদ্ভিদ কোষে অনুপস্থিত?",["সেলুলোজ","কাইটিন","ফসফোলিপিড","ক্লোরোফিল"],1],
+["কোষ প্রাচীর প্রধানত নিচের কোনটি দিয়ে গঠিত হয়?",["Chitin","Lipoprotein","Keratin","Cellulose"],3],
+["ম্যাক্রোফাইব্রিলে নিম্নের কত (%) হেমিসেলুলোজ থাকে?",["10-25","10-30","5-15","5-20"],2],
+["প্রোটোপ্লাজমে পানির পরিমাণ কত?",["৬০ – ৭০%","৭০ – ৮০%","৫০ – ৭০%","৭০ – ৯০%"],3],
+["একমুখী আবর্তন কোথায় পরিলক্ষিত হয়?",["কচু","ঘেটুগাছ","Eucalyptus","পাতাঝাঁঝি"],3],
+["জীবনের ভৌত ভিত্তি কোনটি?",["কোষ ঝিল্লি","প্রোটোপ্লাজম","গলগি বস্তু","মাইটোকন্ড্রিয়া"],1],
+["ভাইরাসের বংশবৃদ্ধিতে পোষকের কোন অঙ্গাণুতে প্রোটিন তৈরি হয়?",["নিউক্লিয়াস","কোষ আবরণী","রাইবোসোম","মাইটোকন্ড্রিয়া"],2],
+["নিচের কোন অঙ্গাণুটি কোষে ‘Translation’ প্রক্রিয়ার সাথে জড়িত?",["Mitochondria","Lysosome","Endoplasmic reticulum","Ribosome"],3],
+["নিচের কোন অঙ্গাণুটি শুক্রাণু গঠনে সহায়তা করে?",["মাইটোকন্ড্রিয়া","ক্লোরোপ্লাস্ট","গলজি বস্তু","সাইটোপ্লাজম"],2],
+["Stabilizer এবং Labilizer নিম্নের কোন অঙ্গাণুর বৈশিষ্ট্য?",["Centrosome","Lysosome","Nucleosome","Ribosome"],1],
+["সিস্টার্নি এবং ভেসিকলের সাথে সংযুক্ত হয়ে জালের মতো গঠন তৈরি করে কোন অঙ্গাণুটি?",["রাইবোসোম","সেন্ট্রোজোম","নিউক্লিয়াস","টিউবিউল"],3],
+["এন্ডোপ্লাজমিক রেটিকুলামের গায়ে দানাদার বস্তু কোনটি?",["জিন","ভেসিকল","লাইসোসোম","রাইবোসোম"],3],
+["এন্ডোপ্লাজমিক রেটিকুলাম এর গঠনতন্ত্র নয় কোনটি?",["সিস্টারনি","ভেসিকল","স্কোয়াড","টিউবিউল"],2],
+["কোষীয় পরিপাকে অংশগ্রহণকারী অঙ্গাণু কোনটি?",["রাইবোসোম","লাইসোসোম","গলজি বস্তু","মাইটোকন্ড্রিয়া"],1],
+["নিচের কোন অসুখটি মাইটোকন্ড্রিয়াল ডিসঅর্ডারের সাথে সম্পর্কযুক্ত নয়?",["পার্কিনসন","অ্যালঝেইমার","টাইপ-১ ডায়াবেটিস","টাইপ-২ ডায়াবেটিস"],3],
+["ডিম্বাণু ও শুক্রাণু গঠনে কোনটি ভূমিকা পালন করে?",["রাইবোসোম","পারঅক্সিসোম","মাইটোকন্ড্রিয়া","প্লাস্টিড"],2],
+["মাইটোকন্ড্রিয়ার মেমব্রেনের ভাঁজকে বলে-",["ক্রিস্টি","অক্সিসোম","ম্যাট্রিক্স","ETS"],0],
+["বাদামি বর্ণের প্লাস্টিডকে কী বলে?",["বায়োপ্লাস্ট","রডোপ্লাস্ট","ফিয়োপ্লাস্ট","ইলায়োপ্লাস্ট"],2]
+];
+const L="ক খ গ ঘ".split(" "),B="০১২৩৪৫৬৭৮৯",bn=n=>String(n).split("").map(d=>B[d]).join("");
+const $=i=>document.getElementById(i);let A=Array(Q.length).fill(-1),T=30*60,iv,name="";
+$("qs").innerHTML=Q.map((q,i)=>`<div class="card"><div class="q">${bn(i+1)}. ${q[0]}</div>`+q[1].map((o,j)=>`<label class="o"><input type="radio" name="q${i}" value="${j}"> ${L[j]}) ${o}</label>`).join("")+`<div class="ex"></div></div>`).join("");
+$("qs").addEventListener("change",e=>{const m=e.target.name.slice(1);A[m]=+e.target.value;$("prog").textContent=bn(A.filter(x=>x>=0).length)+"/"+bn(Q.length)+" উত্তর"});
+$("go").onclick=()=>{name=$("nm").value.trim();$("start").classList.add("hide");$("exam").classList.remove("hide");scrollTo(0,0);iv=setInterval(()=>{T--;$("tm").textContent=bn(String(Math.floor(T/60)).padStart(2,"0"))+":"+bn(String(T%60).padStart(2,"0"));if(T<=0)fin()},1000)};
+$("sub").onclick=()=>{const u=A.filter(x=>x<0).length;if(u&&!confirm(bn(u)+"টি প্রশ্নের উত্তর দেননি। জমা দেবেন?"))return;fin()};
+function fin(){clearInterval(iv);let s=0;Q.forEach((q,i)=>{if(A[i]===q[2])s++});
+const cards=document.querySelectorAll("#qs .card");
+Q.forEach((q,i)=>{cards[i].querySelectorAll("label.o").forEach((l,j)=>{l.querySelector("input").disabled=true;if(j===q[2])l.classList.add("ok");else if(j===A[i])l.classList.add("no")});if(A[i]<0)cards[i].querySelector(".ex").innerHTML='<span class="mut">উত্তর দেননি</span>'});
+const r=$("res");r.innerHTML=`<div class="card" style="text-align:center"><div class="mut">${name?name+" – ":""}আপনার স্কোর</div><div class="big">${bn(s)} / ${bn(Q.length)}</div><div class="mut">শতকরা ${bn(Math.round(s/Q.length*100))}% · ভুল ${bn(A.filter((x,i)=>x>=0&&x!==Q[i][2]).length)}টি · বাদ ${bn(A.filter(x=>x<0).length)}টি</div><p class="mut">নিচে সঠিক উত্তর সবুজ ও ভুল উত্তর লাল রঙে দেখানো হয়েছে।</p></div>`;
+r.classList.remove("hide");$("exam").insertBefore(r,$("qs"));$("sub").classList.add("hide");$("exam").querySelector(".bar").classList.add("hide");scrollTo(0,0)}
+</script>
+</body>
+</html>
